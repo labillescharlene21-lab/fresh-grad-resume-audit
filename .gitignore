@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Data: downloaded or derived from third-party datasets. Never commit.
+data/
+
+# Run logs
+results/*.log
+
+# Result files that contain resume / job-post text from the datasets
+results/**/variants_for_review.csv
+results/industry/industry_scores_long.csv
+results/industry/jd_role_industry.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
